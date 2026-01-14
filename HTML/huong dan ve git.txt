@@ -1,0 +1,13 @@
+https://github.com/QuanNgo123/hocky2_baimodau.git
+tai lan dau
+echo "# hocky2_baimodau" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/QuanNgo123/hocky2_baimodau.git
+git push -u origin main
+tai lan 2 tro len
+git remote add origin https://github.com/QuanNgo123/hocky2_baimodau.git
+git branch -M main
+git push -u origin main
