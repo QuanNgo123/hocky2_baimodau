@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Thông Tin Mới</title>
+    <style>
+        /* Giao diện cơ bản */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f7f6; display: flex; justify-content: center; padding: 50px; }
+        .form-container { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 100%; max-width: 400px; }
+        h2 { text-align: center; color: #333; margin-bottom: 20px; }
+        
+        /* Cấu trúc từng dòng */
+        .input-group { margin-bottom: 15px; }
+        label { display: block; font-weight: bold; margin-bottom: 5px; color: #555; }
+        input[type="text"], input[type="email"], input[type="date"], textarea, select {
+            width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box;
+        }
+        
+        /* Giới tính (Radio buttons) */
+        .radio-group { display: flex; gap: 15px; margin-top: 5px; }
+        .radio-group label { font-weight: normal; }
+
+        /* Nút bấm */
+        button { 
+            width: 100%; background-color: #4CAF50; color: white; border: none; 
+            padding: 12px; border-radius: 6px; cursor: pointer; font-size: 16px; transition: 0.3s;
+        }
+        button:hover { background-color: #45a049; }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>📝 Đăng Ký Thành Viên</h2>
+    
+    <form action="#">
+        <div class="input-group">
+            <label>Họ và Tên</label>
+            <input type="text" placeholder="Nguyễn Văn A" required>
+        </div>
+
+        <div class="input-group">
+            <label>Email</label>
+            <input type="email" placeholder="email@vi-du.com" required>
+        </div>
+
+        <div class="input-group">
+            <label>Ngày sinh</label>
+            <input type="date">
+        </div>
+
+        <div class="input-group">
+            <label>Giới tính</label>
+            <div class="radio-group">
+                <label><input type="radio" name="gender" value="nam"> Nam</label>
+                <label><input type="radio" name="gender" value="nu"> Nữ</label>
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label>Lời nhắn</label>
+            <textarea rows="3" placeholder="Viết gì đó cho chúng tôi..."></textarea>
+        </div>
+
+        <button type="submit">Gửi Đăng Ký</button>
+    </form>
+</div>
+
+</body>
+</html>
